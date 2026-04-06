@@ -1,0 +1,114 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap");
+
+@font-face {
+  font-family: "GeneralSans";
+  src: url("/assets/fonts/GeneralSans.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 200 700;
+}
+
+@font-face {
+  font-family: "PlusJakartaSans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 300 700;
+}
+
+@font-face {
+  font-family: "DMSerifDisplay";
+  src: url("/assets/fonts/DMSerifDisplay.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+
+    /* Background / Foreground */
+    --background: 0.975 0.004 255;
+    --foreground: 0.13 0.025 255;
+
+    /* Card */
+    --card: 1 0 0;
+    --card-foreground: 0.13 0.025 255;
+
+    /* Popover */
+    --popover: 1 0 0;
+    --popover-foreground: 0.13 0.025 255;
+
+    /* Primary — corporate blue */
+    --primary: 0.4 0.16 258;
+    --primary-foreground: 1 0 0;
+
+    /* Secondary */
+    --secondary: 0.965 0.006 255;
+    --secondary-foreground: 0.13 0.025 255;
+
+    /* Muted */
+    --muted: 0.95 0.006 255;
+    --muted-foreground: 0.48 0.022 255;
+
+    /* Accent */
+    --accent: 0.92 0.012 255;
+    --accent-foreground: 0.13 0.025 255;
+
+    /* Destructive */
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 1 0 0;
+
+    /* Border / Input / Ring */
+    --border: 0.875 0.01 255;
+    --input: 0.875 0.01 255;
+    --ring: 0.4 0.16 258;
+
+    /* Navy (left panel) */
+    --navy: 0.16 0.035 258;
+    --navy-foreground: 1 0 0;
+
+    /* Success */
+    --success: 0.55 0.15 145;
+    --success-foreground: 1 0 0;
+
+    /* Warning */
+    --warning: 0.75 0.15 60;
+    --warning-foreground: 0.2 0.05 60;
+
+    /* Charts */
+    --chart-1: 0.4 0.16 258;
+    --chart-2: 0.6 0.15 145;
+    --chart-3: 0.75 0.15 60;
+    --chart-4: 0.577 0.245 27;
+    --chart-5: 0.65 0.18 310;
+
+    /* Sidebar */
+    --sidebar: 0.97 0.006 255;
+    --sidebar-foreground: 0.13 0.025 255;
+    --sidebar-primary: 0.4 0.16 258;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.92 0.012 255;
+    --sidebar-accent-foreground: 0.13 0.025 255;
+    --sidebar-border: 0.875 0.01 255;
+    --sidebar-ring: 0.4 0.16 258;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: "GeneralSans", sans-serif;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: "GeneralSans", sans-serif;
+    font-weight: 700;
+  }
+}
